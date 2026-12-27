@@ -4,606 +4,203 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Memorie Sbiadite — Fotografia Vintage Dark</title>
-  <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,500;0,600;0,700;1,400&family=PT+Sans:wght@400;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-  <div class="page-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inizio" class="brand">
+        <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+        <span>Memorie Sbiadite</span>
+      </a>
+      <nav aria-label="Navigazione principale" class="nav">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#memorie">Memorie</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Top Navigation -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#inizio" class="brand-link focus-ring">
-          <span class="material-symbols-outlined icon-lg" style="color: var(--dark-primary);" aria-hidden="true">photo_camera</span>
-          <span class="brand-title">Memorie Sbiadite</span>
-        </a>
+  <main id="inizio">
 
-        <nav aria-label="Navigazione principale" class="nav-links">
-          <a href="#portfolio" class="nav-link focus-ring">Portfolio</a>
-          <a href="#memorie" class="nav-link focus-ring">Memorie</a>
-          <a href="#contatti" class="nav-link focus-ring">Contatti</a>
-        </nav>
+    <section class="section">
+      <div class="container split">
+        <div class="stack-lg">
+          <span class="eyebrow">Archivio analogico · 35mm &amp; medio formato</span>
+          <h1>Frammenti di silenzio e memorie sbiadite</h1>
+          <p class="lead">
+            Fotografie scattate nella penombra di ville abbandonate, nature morte dimenticate dal tempo, boschi al crepuscolo e antichi cimiteri monumentali.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+              <span>Esplora il portfolio</span>
+            </a>
+            <a href="#contatti" class="btn btn-secondary">Scrivimi</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img src="./images/hero_urbex_corridor.jpg" fetchpriority="high" decoding="async" alt="Corridoio di una villa storica abbandonata illuminato da una luce crepuscolare filtrata dalle persiane">
+          <figcaption>
+            <span class="muted">Corridoio d'inverno, Villa Valmarana</span>
+            <span class="meta">TAV. 00 · 1998</span>
+          </figcaption>
+        </figure>
       </div>
-    </header>
+    </section>
 
-    <main id="inizio" class="section-divider">
-
-      <!-- Hero Section -->
-      <section class="section section-divider">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">Archivio analogico · 35mm &amp; medio formato</span>
-            <h1 class="hero-title">
-              Frammenti di silenzio e memorie sbiadite
-            </h1>
-            <p class="lead-text">
-              Fotografie scattate nella penombra di ville abbandonate, nature morte dimenticate dal tempo, boschi al crepuscolo e antichi cimiteri monumentali.
-            </p>
-            <div class="hero-actions">
-              <a href="#portfolio" class="btn btn-primary focus-ring">
-                <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_downward</span>
-                <span>Esplora il portfolio</span>
-              </a>
-
-              <a href="#contatti" class="btn btn-secondary focus-ring">
-                <span>Scrivimi</span>
-              </a>
-            </div>
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="portfolio-head">
+          <div class="stack">
+            <h2>Portfolio</h2>
+            <p class="muted">Una raccolta essenziale di stampe e negativi. Seleziona una serie o apri qualsiasi fotografia per leggere la nota d'archivio.</p>
           </div>
-
-          <div class="stack-md">
-            <figure class="hero-figure">
-              <div class="hero-media">
-                <img src="./images/hero_urbex_corridor.jpg" fetchpriority="high" decoding="async" alt="Corridoio di una villa storica abbandonata illuminato da una luce crepuscolare filtrata dalle persiane">
-              </div>
-              <figcaption class="hero-caption">
-                <span class="body-text">Corridoio d'inverno, Villa Valmarana</span>
-                <span class="meta-label">TAV. 00 · 1998</span>
-              </figcaption>
-            </figure>
-          </div>
+          <span id="photo-count" aria-live="polite" class="meta">8 tavole visibili</span>
         </div>
-      </section>
 
-      <!-- Portfolio Section -->
-      <section id="portfolio" class="section section-divider">
-        <div class="container">
-          <div class="portfolio-header">
-            <div class="portfolio-title-row">
-              <div class="title-stack">
-                <h2 class="section-title">Portfolio</h2>
-                <p class="body-text prose-width">
-                  Una raccolta essenziale di stampe e negativi. Seleziona una serie o apri qualsiasi fotografia per leggere la nota d'archivio.
-                </p>
-              </div>
-              <span id="photo-count" aria-live="polite" class="meta-label">
-                8 tavole visibili
-              </span>
-            </div>
-
-            <div role="tablist" aria-label="Categorie del portfolio" class="tabs-bar">
-              <button type="button" role="tab" id="tab-tutte" aria-controls="portfolio-grid" data-filter="tutte" aria-selected="true" tabindex="0" class="filter-tab is-active focus-ring">
-                Tutte
-              </button>
-              <button type="button" role="tab" id="tab-urbex" aria-controls="portfolio-grid" data-filter="urbex" aria-selected="false" tabindex="-1" class="filter-tab focus-ring">
-                Urbex
-              </button>
-              <button type="button" role="tab" id="tab-natura-morta" aria-controls="portfolio-grid" data-filter="natura-morta" aria-selected="false" tabindex="-1" class="filter-tab focus-ring">
-                Natura morta
-              </button>
-              <button type="button" role="tab" id="tab-boschi" aria-controls="portfolio-grid" data-filter="boschi" aria-selected="false" tabindex="-1" class="filter-tab focus-ring">
-                Boschi
-              </button>
-              <button type="button" role="tab" id="tab-cimiteri" aria-controls="portfolio-grid" data-filter="cimiteri" aria-selected="false" tabindex="-1" class="filter-tab focus-ring">
-                Cimiteri
-              </button>
-            </div>
-          </div>
-
-          <!-- Photo Grid -->
-          <div id="portfolio-grid" role="tabpanel" class="portfolio-grid">
-
-            <!-- Photo 0: Urbex -->
-            <article data-category="urbex" data-title="Corridoio d'inverno" data-meta="Urbex · 1998 · Rullino 00" data-memory="Intonaco scrostato e tavole di legno coperte di polvere. La luce del crepuscolo entra dalle persiane socchiuse e disegna ombre lunghe lungo l'intero corridoio." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/hero_urbex_corridor.jpg" loading="lazy" decoding="async" alt="Corridoio di una villa storica abbandonata al crepuscolo">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Corridoio d'inverno</h3>
-                  <span class="meta-label">Urbex · 1998</span>
-                </div>
-                <p class="body-text">
-                  Intonaco scrostato e ombre lunghe in una villa dimenticata dalla fine del secolo.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 1: Urbex -->
-            <article data-category="urbex" data-title="La scala della serra" data-meta="Urbex · 1996 · Rullino 07" data-memory="Ferro battuto coperto di ruggine e vetri opachi. Nessuno sale questi gradini da quarant'anni, eppure l'aria conserva ancora l'eco dei passi." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/urbex_staircase.jpg" loading="lazy" decoding="async" alt="Scala a chiocciola arrugginita in un edificio industriale abbandonato">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">La scala della serra</h3>
-                  <span class="meta-label">Urbex · 1996</span>
-                </div>
-                <p class="body-text">
-                  Ferro battuto coperto di ruggine e polvere sospesa nella luce del tardo pomeriggio.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 2: Natura morta -->
-            <article data-category="natura-morta" data-title="Ore ferme sul legno" data-meta="Natura morta · 1999 · Rullino 12" data-memory="Un orologio da tasca fermo alle cinque meno dieci, petali secchi e una boccetta scura. Oggetti lasciati su un tavolo come promemoria di un ritorno mai avvenuto." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/natura_morta_clock.jpg" loading="lazy" decoding="async" alt="Orologio da tasca antico, rose appassite e boccetta di vetro su tavolo scuro">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Ore ferme sul legno</h3>
-                  <span class="meta-label">Natura morta · 1999</span>
-                </div>
-                <p class="body-text">
-                  Un orologio da tasca fermo, petali secchi e una boccetta di vetro nella penombra.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 3: Boschi -->
-            <article data-category="boschi" data-title="Faggi nella nebbia" data-meta="Boschi · 2001 · Rullino 19" data-memory="Tra i tronchi contorti il buio arriva prima che il cielo si spenga. La nebbia cancella i confini e lascia soltanto sagome silenziose." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/bosco_crepuscolo.jpg" loading="lazy" decoding="async" alt="Bosco antico avvolto nella nebbia al crepuscolo">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Faggi nella nebbia</h3>
-                  <span class="meta-label">Boschi · 2001</span>
-                </div>
-                <p class="body-text">
-                  Tra i tronchi contorti il crepuscolo dissolve i contorni dentro una foschia immobile.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 4: Cimiteri -->
-            <article data-category="cimiteri" data-title="Custode di pietra" data-meta="Cimiteri · 1995 · Rullino 03" data-memory="Un angelo scolpito nella pietra consumata dalla pioggia, dietro cancelli in ferro battuto. Qui la memoria si affida al muschio e all'ombra dei cipressi." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/cimitero_gotico.jpg" loading="lazy" decoding="async" alt="Statua di angelo in pietra e cancelli in ferro in un cimitero gotico nella nebbia">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Custode di pietra</h3>
-                  <span class="meta-label">Cimiteri · 1995</span>
-                </div>
-                <p class="body-text">
-                  Scultura gotica consumata dal tempo tra cancelli antichi e ombre di cipressi.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 5: Natura morta -->
-            <article data-category="natura-morta" data-title="Pagine d'autunno" data-meta="Natura morta · 2000 · Rullino 15" data-memory="Volumi rilegati in pelle scura, foglie raccolte in un parco ormai spoglio e un candeliere spento. Piccole reliquie di serate trascorse in silenzio." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/natura_morta_books.jpg" loading="lazy" decoding="async" alt="Libri antichi rilegati in pelle, foglie secche e candeliere d'argento al buio">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Pagine d'autunno</h3>
-                  <span class="meta-label">Natura morta · 2000</span>
-                </div>
-                <p class="body-text">
-                  Volumi consunti, foglie essiccate e un candeliere spento vicino alla finestra.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 6: Boschi -->
-            <article data-category="boschi" data-title="Sentiero nel semi-buio" data-meta="Boschi · 2002 · Rullino 21" data-memory="Un tracciato appena visibile sotto i pini, dove le pietre coperte di muschio segnano la strada di ritorno prima della notte." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/bosco_sentiero.jpg" loading="lazy" decoding="async" alt="Sentiero solitario nel bosco al crepuscolo tra pini scuri e pietre con muschio">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Sentiero nel semi-buio</h3>
-                  <span class="meta-label">Boschi · 2002</span>
-                </div>
-                <p class="body-text">
-                  Un passaggio silenzioso tra pietre antiche e chiome fitte prima della notte.
-                </p>
-              </button>
-            </article>
-
-            <!-- Photo 7: Cimiteri -->
-            <article data-category="cimiteri" data-title="Volte del colonnato" data-meta="Cimiteri · 1997 · Rullino 09" data-memory="Archi in pietra che si ripetono in prospettiva fino a perdersi nell'ombra. Ogni lapide conserva un nome che il tempo rende sempre più lieve." class="photo-card">
-              <button type="button" class="photo-trigger focus-ring">
-                <div class="photo-thumb">
-                  <img src="./images/cimitero_colonnato.jpg" loading="lazy" decoding="async" alt="Colonnato di un cimitero monumentale con archi in pietra e ombre profonde">
-                  <span class="material-symbols-outlined icon-sm photo-expand-badge" aria-hidden="true">open_in_full</span>
-                </div>
-                <div class="card-header">
-                  <h3 class="card-title">Volte del colonnato</h3>
-                  <span class="meta-label">Cimiteri · 1997</span>
-                </div>
-                <p class="body-text">
-                  Archi in pietra e bassorilievi in marmo velati dalla luce radente del tramonto.
-                </p>
-              </button>
-            </article>
-
-          </div>
+        <div role="tablist" aria-label="Categorie del portfolio" class="tabs">
+          <button type="button" role="tab" data-filter="tutte" aria-selected="true" tabindex="0" class="filter-tab is-active">Tutte</button>
+          <button type="button" role="tab" data-filter="urbex" aria-selected="false" tabindex="-1" class="filter-tab">Urbex</button>
+          <button type="button" role="tab" data-filter="natura-morta" aria-selected="false" tabindex="-1" class="filter-tab">Natura morta</button>
+          <button type="button" role="tab" data-filter="boschi" aria-selected="false" tabindex="-1" class="filter-tab">Boschi</button>
+          <button type="button" role="tab" data-filter="cimiteri" aria-selected="false" tabindex="-1" class="filter-tab">Cimiteri</button>
         </div>
-      </section>
 
-      <!-- Memories / About Section -->
-      <section id="memorie" class="section section-divider">
-        <div class="container split-grid">
-          <div class="stack-md">
-            <span class="eyebrow">Note di camera oscura</span>
-            <h2 class="section-title">Antichi ricordi e memorie sbiadite</h2>
-          </div>
+        <div id="portfolio-grid" role="tabpanel" class="grid-2"></div>
+      </div>
+    </section>
 
-          <div class="stack-lg">
-            <p class="lead-text lead-text--strong">
-              Ogni immagine nasce dall'attesa della luce giusta: quell'istante breve tra il giorno e la notte in cui le stanze vuote, i boschi fitti e i viali di pietra restituiscono ciò che è rimasto sospeso.
-            </p>
-            <p class="body-text prose-width">
-              Questo archivio raccoglie scatti su pellicola sviluppati lentamente, accettando la grana, le ombre profonde e i toni attenuati come parte naturale del ricordo. Non c'è ricerca di perfezione digitale, ma fedeltà all'atmosfera di luoghi che il presente ha dimenticato.
-            </p>
+    <section id="memorie" class="section">
+      <div class="container split split--top">
+        <div class="stack">
+          <span class="eyebrow">Note di camera oscura</span>
+          <h2>Antichi ricordi e memorie sbiadite</h2>
+        </div>
 
-            <div class="info-grid">
-              <div class="title-stack">
-                <span class="info-label">Pellicola e stampa</span>
-                <p class="body-text">
-                  Negativi 35mm e medio formato stampati su carta baritata a tono caldo.
-                </p>
-              </div>
-              <div class="title-stack">
-                <span class="info-label">Archivio aperto</span>
-                <p class="body-text">
-                  Stampe numerate e collaborazioni editoriali disponibili su richiesta.
-                </p>
-              </div>
+        <div class="stack-lg">
+          <p class="lead lead--strong">
+            Ogni immagine nasce dall'attesa della luce giusta: quell'istante breve tra il giorno e la notte in cui le stanze vuote, i boschi fitti e i viali di pietra restituiscono ciò che è rimasto sospeso.
+          </p>
+          <p class="muted">
+            Questo archivio raccoglie scatti su pellicola sviluppati lentamente, accettando la grana, le ombre profonde e i toni attenuati come parte naturale del ricordo. Non c'è ricerca di perfezione digitale, ma fedeltà all'atmosfera di luoghi che il presente ha dimenticato.
+          </p>
+          <div class="grid-2 grid-2--sm info-grid">
+            <div class="stack">
+              <span class="label">Pellicola e stampa</span>
+              <p class="muted">Negativi 35mm e medio formato stampati su carta baritata a tono caldo.</p>
+            </div>
+            <div class="stack">
+              <span class="label">Archivio aperto</span>
+              <p class="muted">Stampe numerate e collaborazioni editoriali disponibili su richiesta.</p>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- Contact Section -->
-      <section id="contatti" class="section">
-        <div class="container split-grid">
-          <div class="stack-md">
-            <span class="eyebrow">Contatti</span>
-            <h2 class="section-title">Scrivi una nota</h2>
-            <p class="body-text prose-width">
-              Per informazioni sulle stampe, mostre o segnalazioni di luoghi storici e architetture abbandonate, puoi inviare un messaggio diretto da qui.
-            </p>
-            <div class="contact-details">
-              <a href="mailto:archivio@memoriesbiadite.it" class="contact-item focus-ring">
-                <span class="material-symbols-outlined icon-sm" style="color: var(--dark-primary);" aria-hidden="true">mail</span>
-                <span class="body-text" style="color: inherit;">archivio@memoriesbiadite.it</span>
-              </a>
-              <div class="contact-item">
-                <span class="material-symbols-outlined icon-sm" style="color: var(--dark-primary);" aria-hidden="true">location_on</span>
-                <span class="body-text">Torino, Italia</span>
-              </div>
+    <section id="contatti" class="section">
+      <div class="container split split--top">
+        <div class="stack">
+          <span class="eyebrow">Contatti</span>
+          <h2>Scrivi una nota</h2>
+          <p class="muted">Per informazioni sulle stampe, mostre o segnalazioni di luoghi storici e architetture abbandonate, puoi inviare un messaggio diretto da qui.</p>
+          <div class="stack">
+            <a href="mailto:archivio@memoriesbiadite.it" class="contact-item">
+              <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+              <span>archivio@memoriesbiadite.it</span>
+            </a>
+            <div class="contact-item">
+              <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              <span>Torino, Italia</span>
             </div>
           </div>
+        </div>
 
-          <div class="contact-card">
-            <form id="contact-form" class="stack-lg" novalidate>
-              <div class="form-row">
-                <label class="field">
-                  <span class="info-label">Nome</span>
-                  <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Il tuo nome" class="input">
-                </label>
-
-                <label class="field">
-                  <span class="info-label">Indirizzo email</span>
-                  <div class="field-input-wrap">
-                    <span class="material-symbols-outlined icon-sm field-icon" aria-hidden="true">mail</span>
-                    <input id="contact-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="nome@esempio.it" class="input input--with-icon">
-                  </div>
-                </label>
-              </div>
-
+        <div class="contact-card">
+          <form id="contact-form" class="stack-lg" novalidate>
+            <div class="grid-2 grid-2--sm">
               <label class="field">
-                <span class="info-label">Messaggio</span>
-                <textarea id="contact-message" name="message" rows="4" required placeholder="Scrivi qui la tua richiesta o il titolo della fotografia che ti interessa..." class="textarea"></textarea>
+                <span class="label">Nome</span>
+                <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Il tuo nome" class="input">
               </label>
-
-              <p id="form-error" role="alert" hidden class="form-error">
-                Compila tutti i campi con un indirizzo email valido prima di inviare.
-              </p>
-
-              <div class="form-footer">
-                <span class="hint-text">Si aprirà il tuo client email predefinito.</span>
-                <button type="submit" class="btn btn-primary focus-ring">
-                  <span>Invia messaggio</span>
-                </button>
-              </div>
-            </form>
-
-            <!-- Confirmation state -->
-            <div id="form-success" role="status" tabindex="-1" hidden class="form-success">
-              <div class="form-success-head">
-                <span class="material-symbols-outlined icon-xl" aria-hidden="true">check_circle</span>
-                <h3 class="modal-title">Bozza email pronta</h3>
-              </div>
-              <p id="form-success-text" class="body-text">
-                Se il client email non si è aperto automaticamente, scrivi direttamente a archivio@memoriesbiadite.it.
-              </p>
-              <div>
-                <button id="reset-form-btn" type="button" class="btn btn-secondary btn-sm focus-ring">
-                  <span>Invia un altro messaggio</span>
-                </button>
-              </div>
+              <label class="field">
+                <span class="label">Indirizzo email</span>
+                <div class="input-wrap">
+                  <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                  <input id="contact-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="nome@esempio.it" class="input input--icon">
+                </div>
+              </label>
             </div>
+
+            <label class="field">
+              <span class="label">Messaggio</span>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Scrivi qui la tua richiesta o il titolo della fotografia che ti interessa..." class="textarea"></textarea>
+            </label>
+
+            <p id="form-error" role="alert" hidden class="form-error">
+              Compila tutti i campi con un indirizzo email valido prima di inviare.
+            </p>
+
+            <div class="form-footer">
+              <span class="hint">Si aprirà il tuo client email predefinito.</span>
+              <button type="submit" class="btn btn-primary">Invia messaggio</button>
+            </div>
+          </form>
+
+          <div id="form-success" role="status" tabindex="-1" hidden class="stack">
+            <div class="success-head">
+              <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              <h3>Bozza email pronta</h3>
+            </div>
+            <p id="form-success-text" class="muted"></p>
+            <div><button id="reset-form-btn" type="button" class="btn btn-secondary">Invia un altro messaggio</button></div>
           </div>
         </div>
-      </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <span class="body-text">Memorie Sbiadite — Archivio fotografico analogico</span>
-        <span class="hint-text">© 2026 · Tutti i diritti riservati</span>
       </div>
-    </footer>
+    </section>
 
-  </div>
+  </main>
 
-  <!-- Lightbox Modal -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="muted">Memorie Sbiadite — Archivio fotografico analogico</span>
+      <span class="hint">© 2026 · Tutti i diritti riservati</span>
+    </div>
+  </footer>
+
   <div id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden class="lightbox">
     <div class="lightbox-panel">
       <div class="lightbox-bar">
-        <span id="lightbox-meta" class="meta-label"></span>
-        <button id="lightbox-close" type="button" aria-label="Chiudi anteprima" class="btn-icon focus-ring">
-          <span class="material-symbols-outlined icon-md" aria-hidden="true">close</span>
+        <span id="lightbox-meta" class="meta"></span>
+        <button id="lightbox-close" type="button" aria-label="Chiudi anteprima" class="btn-icon">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
         </button>
       </div>
-
       <div class="lightbox-stage">
         <img id="lightbox-img" alt="">
-        <p id="lightbox-img-error" hidden class="body-text lightbox-error">
-          Impossibile caricare l'immagine.
-        </p>
+        <p id="lightbox-img-error" hidden class="muted">Impossibile caricare l'immagine.</p>
       </div>
-
-      <div class="lightbox-footer">
-        <div class="title-stack prose-width">
-          <h3 id="lightbox-title" class="modal-title"></h3>
-          <p id="lightbox-memory" class="body-text"></p>
+      <div class="lightbox-foot">
+        <div class="stack">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-memory" class="muted"></p>
         </div>
-
         <div class="lightbox-nav">
-          <button id="lightbox-prev" type="button" aria-label="Fotografia precedente" class="btn-icon focus-ring">
-            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          <button id="lightbox-prev" type="button" aria-label="Fotografia precedente" class="btn-icon">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
           </button>
-          <button id="lightbox-next" type="button" aria-label="Fotografia successiva" class="btn-icon focus-ring">
-            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_forward</span>
+          <button id="lightbox-next" type="button" aria-label="Fotografia successiva" class="btn-icon">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
           </button>
         </div>
       </div>
     </div>
   </div>
-
-  <script>
-    (function () {
-      const tabs = Array.from(document.querySelectorAll('.filter-tab'));
-      const cards = Array.from(document.querySelectorAll('.photo-card'));
-      const photoCount = document.getElementById('photo-count');
-
-      function applyFilter(filter) {
-        let visibleCount = 0;
-        cards.forEach(function (card) {
-          const match = filter === 'tutte' || card.dataset.category === filter;
-          card.hidden = !match;
-          if (match) visibleCount += 1;
-        });
-
-        photoCount.textContent = visibleCount === 1 ? '1 tavola visibile' : visibleCount + ' tavole visibili';
-
-        tabs.forEach(function (tab) {
-          const isSelected = tab.dataset.filter === filter;
-          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
-          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
-          tab.classList.toggle('is-active', isSelected);
-        });
-      }
-
-      tabs.forEach(function (tab, index) {
-        tab.addEventListener('click', function () {
-          applyFilter(tab.dataset.filter);
-        });
-        tab.addEventListener('keydown', function (e) {
-          let targetIndex = null;
-          if (e.key === 'ArrowRight') targetIndex = (index + 1) % tabs.length;
-          else if (e.key === 'ArrowLeft') targetIndex = (index - 1 + tabs.length) % tabs.length;
-          else if (e.key === 'Home') targetIndex = 0;
-          else if (e.key === 'End') targetIndex = tabs.length - 1;
-          if (targetIndex !== null) {
-            e.preventDefault();
-            tabs[targetIndex].focus();
-            applyFilter(tabs[targetIndex].dataset.filter);
-          }
-        });
-      });
-
-      // Lightbox with focus trap & scroll lock
-      const lightbox = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lightbox-img');
-      const lbImgError = document.getElementById('lightbox-img-error');
-      const lbTitle = document.getElementById('lightbox-title');
-      const lbMeta = document.getElementById('lightbox-meta');
-      const lbMemory = document.getElementById('lightbox-memory');
-      const lbClose = document.getElementById('lightbox-close');
-      const lbPrev = document.getElementById('lightbox-prev');
-      const lbNext = document.getElementById('lightbox-next');
-      const lbFocusables = [lbClose, lbPrev, lbNext];
-
-      let currentVisibleCards = [];
-      let currentIndex = 0;
-      let lastFocusedEl = null;
-
-      lbImg.addEventListener('error', function () {
-        lbImg.hidden = true;
-        lbImgError.hidden = false;
-      });
-
-      function openLightbox(card) {
-        lastFocusedEl = document.activeElement;
-        currentVisibleCards = cards.filter(function (c) { return !c.hidden; });
-        currentIndex = currentVisibleCards.indexOf(card);
-        renderLightbox();
-        lightbox.hidden = false;
-        document.body.classList.add('no-scroll');
-        lbClose.focus();
-      }
-
-      function renderLightbox() {
-        const card = currentVisibleCards[currentIndex];
-        if (!card) return;
-        const imgEl = card.querySelector('img');
-        lbImgError.hidden = true;
-        lbImg.hidden = false;
-        lbImg.src = imgEl ? (imgEl.currentSrc || imgEl.src) : '';
-        lbImg.alt = imgEl ? imgEl.alt : card.dataset.title;
-        lbTitle.textContent = card.dataset.title;
-        lbMeta.textContent = card.dataset.meta;
-        lbMemory.textContent = card.dataset.memory;
-      }
-
-      function closeLightbox() {
-        lightbox.hidden = true;
-        lbImg.removeAttribute('src');
-        document.body.classList.remove('no-scroll');
-        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
-          lastFocusedEl.focus();
-        }
-      }
-
-      cards.forEach(function (card) {
-        const trigger = card.querySelector('.photo-trigger');
-        if (trigger) {
-          trigger.addEventListener('click', function () {
-            openLightbox(card);
-          });
-        }
-      });
-
-      lbClose.addEventListener('click', closeLightbox);
-      lbPrev.addEventListener('click', function () {
-        if (!currentVisibleCards.length) return;
-        currentIndex = (currentIndex - 1 + currentVisibleCards.length) % currentVisibleCards.length;
-        renderLightbox();
-      });
-      lbNext.addEventListener('click', function () {
-        if (!currentVisibleCards.length) return;
-        currentIndex = (currentIndex + 1) % currentVisibleCards.length;
-        renderLightbox();
-      });
-      lightbox.addEventListener('click', function (e) {
-        if (e.target === lightbox) closeLightbox();
-      });
-      document.addEventListener('keydown', function (e) {
-        if (lightbox.hidden) return;
-        if (e.key === 'Escape') closeLightbox();
-        else if (e.key === 'ArrowLeft') lbPrev.click();
-        else if (e.key === 'ArrowRight') lbNext.click();
-        else if (e.key === 'Tab') {
-          const first = lbFocusables[0];
-          const last = lbFocusables[lbFocusables.length - 1];
-          if (e.shiftKey && document.activeElement === first) {
-            e.preventDefault();
-            last.focus();
-          } else if (!e.shiftKey && document.activeElement === last) {
-            e.preventDefault();
-            first.focus();
-          }
-        }
-      });
-
-      // Contact form (mailto + accessible validation)
-      const form = document.getElementById('contact-form');
-      const nameInput = document.getElementById('contact-name');
-      const emailInput = document.getElementById('contact-email');
-      const messageInput = document.getElementById('contact-message');
-      const formError = document.getElementById('form-error');
-      const formSuccess = document.getElementById('form-success');
-      const formSuccessText = document.getElementById('form-success-text');
-      const resetFormBtn = document.getElementById('reset-form-btn');
-
-      [nameInput, emailInput, messageInput].forEach(function (field) {
-        field.addEventListener('input', function () {
-          field.removeAttribute('aria-invalid');
-          field.removeAttribute('aria-describedby');
-          if (!formError.hidden) formError.hidden = true;
-        });
-      });
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        const name = nameInput.value.trim();
-        const email = emailInput.value.trim();
-        const message = messageInput.value.trim();
-        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
-        const checks = [
-          { el: nameInput, valid: Boolean(name) },
-          { el: emailInput, valid: emailValid },
-          { el: messageInput, valid: Boolean(message) },
-        ];
-        const firstInvalid = checks.find(function (c) { return !c.valid; });
-
-        checks.forEach(function (c) {
-          if (!c.valid) {
-            c.el.setAttribute('aria-invalid', 'true');
-            c.el.setAttribute('aria-describedby', 'form-error');
-          } else {
-            c.el.removeAttribute('aria-invalid');
-            c.el.removeAttribute('aria-describedby');
-          }
-        });
-
-        if (firstInvalid) {
-          formError.hidden = false;
-          firstInvalid.el.focus();
-          return;
-        }
-
-        formError.hidden = true;
-        const subject = encodeURIComponent('Richiesta dal portfolio — ' + name);
-        const body = encodeURIComponent('Nome: ' + name + '\nEmail: ' + email + '\n\n' + message);
-        window.location.href = 'mailto:archivio@memoriesbiadite.it?subject=' + subject + '&body=' + body;
-
-        form.hidden = true;
-        formSuccessText.textContent = 'Grazie ' + name + ', abbiamo preparato la bozza email verso archivio@memoriesbiadite.it.';
-        formSuccess.hidden = false;
-        formSuccess.focus();
-      });
-
-      resetFormBtn.addEventListener('click', function () {
-        form.reset();
-        formSuccess.hidden = true;
-        form.hidden = false;
-        nameInput.focus();
-      });
-    })();
-  </script>
+  <script src="./script.js" defer></script>
 
 </body>
 </html>
